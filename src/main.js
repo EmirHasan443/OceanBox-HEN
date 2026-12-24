@@ -93,7 +93,7 @@ async function main() {
   if (!fw_supported) {
     const list =
       typeof SUPPORTED_FIRMWARES !== 'undefined' ? SUPPORTED_FIRMWARES.join(', ') : '(none)';
-    logger.info(`Firmware ${FW_VERSION} is not supported by ElNino.`);
+    logger.info(`Firmware ${FW_VERSION} is not supported by OceanBox HEN.`);
     logger.info(`Supported firmwares: ${list}.`);
     set_status('Unsupported firmware');
     return;
