@@ -34,6 +34,7 @@ served at the site root.
 - **TFujiwara** — gave NaN subscription for GLM 5.3
 - **discodrew** — for using Claude subscription
 - **UnknownLabs community** — thanks for the ride and the fun calls
+- **Modification and activation for personal use : OceanBox Repack
 
 ## PR Credits
 
