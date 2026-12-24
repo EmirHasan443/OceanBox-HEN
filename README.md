@@ -14,7 +14,7 @@ served at the site root.
    **Secondary DNS** empty.
 2. Open the **User's Guide** from Settings — with the DNS set, this opens the
    browser.
-3. In that browser, go to **`https://breadjs.github.io/elnino/`**. The chain
+3. In that browser, go to **`https://emirhasan443.github.io/OceanBox-HEN/`**. The chain
    starts on its own — watch the Logs panel.
 
 ## Supported firmware
