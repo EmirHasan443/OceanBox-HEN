@@ -1,31 +1,24 @@
-# OceanBox Hen
+# 🌊 OceanBox HEN
 
-A PS5 WebKit jailbreak chain for firmware **14.23**, **14.22**, **14.20**, **14.10** and **14.00**, by **BreadJS**, **Ascend** & **GK1899**.
+A custom, streamlined PS5 WebKit userland & native bootstrap environment built for system firmwares **14.00** through **14.23**.
 
-Open the page in the PS5 browser and the chain runs automatically — all output
-shows live in the on-screen **Logs** panel. It runs on any plain static/HTTPS
-host (network telemetry is off by default); just make sure `elfldr.elf` is
-served at the site root.
+Designed with an ocean-inspired PS5 interface, **OceanBox HEN** automates the WebKit exploit chain directly from your console's browser, displaying real-time progress inside the live **Logs** terminal and automatically initializing the ELF loader (`elfldr.elf`) on port **9021** for instant payload injection.
 
-## How to use
+## Quick Setup & Activation
 
-1. On your PS5, go to **Settings → Network → Set Up Internet Connection**, edit
-   your connection, and set the **Primary DNS** to **`45.56.67.85`**. Leave the
-   **Secondary DNS** empty.
-2. Open the **User's Guide** from Settings — with the DNS set, this opens the
-   browser.
-3. In that browser, go to **`https://emirhasan443.github.io/OceanBox-HEN/`**. The chain
-   starts on its own — watch the Logs panel.
+1. **Configure Network DNS:** Navigate to **Settings → Network → Set Up Internet Connection**, select your active network, choose **Advanced Settings**, and set **Primary DNS** to **`45.56.67.85`** (leave **Secondary DNS** blank / `0.0.0.0`).
+2. **Launch Console Browser:** Go back to **Settings** and open **User's Guide** to trigger the built-in web browser while blocking official system updates.
+3. **Initiate OceanBox HEN:** Enter **`https://emirhasan443.github.io/OceanBox-HEN/`** in the address bar. The bootstrap sequence will execute automatically—monitor the **Logs** panel until completion.
 
-## Supported firmware
+## Compatibility Matrix
 
-| Firmware | Status |
-| :------: | :----- |
-| 14.23    | 🟢 Supported |
-| 14.22    | 🟢 Supported |
-| 14.20    | 🟢 Supported |
-| 14.10    | 🟢 Supported |
-| 14.00    | 🟢 Supported |
+| System Firmware | Compatibility Status | ELF Loader (Port 9021) |
+| :-------------: | :------------------: | :--------------------: |
+| **14.23**       | 🟢 Ready & Supported | ✅ Auto-Loaded          |
+| **14.22**       | 🟢 Ready & Supported | ✅ Auto-Loaded          |
+| **14.20**       | 🟢 Ready & Supported | ✅ Auto-Loaded          |
+| **14.10**       | 🟢 Ready & Supported | ✅ Auto-Loaded          |
+| **14.00**       | 🟢 Ready & Supported | ✅ Auto-Loaded          |
 
 ## Credits
 
@@ -34,7 +27,7 @@ served at the site root.
 - **TFujiwara** — gave NaN subscription for GLM 5.3
 - **discodrew** — for using Claude subscription
 - **UnknownLabs community** — thanks for the ride and the fun calls
-- **Modification and activation for personal use : OceanBox Repack
+- **Modification and activation for personal use** : OceanBox Repack
 
 ## PR Credits
 
