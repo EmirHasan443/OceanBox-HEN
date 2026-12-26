@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f9ff" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <title>OceanBox HEN — PS5 14.00–14.42</title>
+    <link rel="stylesheet" href="styles.css?v=3" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="intro">
+        <div class="brand-row">
+          <img class="project-logo" src="project-logo.png" alt="OceanBox HEN" />
+          <div class="brand-copy">
+            <p class="eyebrow"><span></span> OCEANBOX SYSTEMS</p>
+            <h1>OceanBox <strong>HEN</strong></h1>
+            <p class="tagline">A clean, reliable PS5 WebKit bootstrap experience.</p>
+            <p class="creators">by <strong>Amir Hasan</strong> · <strong>@amirhasan443</strong></p>
+            <p class="fw-detect" id="fw-detect" aria-live="polite" hidden>Detecting firmware…</p>
+          </div>
+        </div>
+        <div class="credits-area">
+          <div class="release-card">
+            <span class="release-label">RELEASE</span>
+            <strong>14.00 — 14.42</strong>
+            <span class="release-status"><i></i> Multi-firmware build</span>
+          </div>
+          <div class="credits" aria-label="Credits">
+            <p><strong>Authors</strong> — BreadJS, Ascend &amp; GK1899</p>
+            <p><strong>Community</strong> — SSN, TFujiwara, discodrew</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="console" aria-label="OceanBox HEN logs">
+        <div class="console-header">
+          <div class="console-heading">
+            <span class="console-icon" aria-hidden="true">&gt;_</span>
+            <div><h2>System Logs</h2><p>Live bootstrap activity</p></div>
+          </div>
+          <span class="console-status"><span class="status-dot" id="status-dot"></span><span id="status-text">Ready</span></span>
+        </div>
+        <div class="log-output" id="log-output" role="log" aria-live="polite" aria-relevant="additions"><pre id="console"></pre></div>
+        <div class="console-footer"><span>OCEANBOX HEN · NATIVE BOOTSTRAP</span><span id="log-count">SECURE SESSION</span></div>
+      </section>
+
+      <p id="success-banner" class="success-banner" role="status" hidden></p>
+      <p id="restart-banner" class="restart-banner" role="alert" hidden><span aria-hidden="true">!</span> Something failed — please <strong>restart your PS5</strong> and reload this page to try again.</p>
+      <footer class="page-footer"><span>OceanBox HEN</span><span>Designed for PS5 firmware 14.00–14.42</span></footer>
+    </main>
+
+    <script>
+      (function () {
+        const FALLBACK = 'https://emirhasan443.github.io/OceanBox-HEN/src/main.js';
+        const cacheBust = '?v=' + Date.now();
+        function load(src, onerror) {
+          const script = document.createElement('script');
+          script.src = src + cacheBust;
+          script.async = false;
+          if (onerror) script.onerror = onerror;
+          document.body.appendChild(script);
+        }
+        load('src/main.js', function () { load(FALLBACK); });
+      })();
+    </script>
+  </body>
+</html>
